@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-surface font-sans text-ink antialiased; }
+  :where(section, article, main)[id] { scroll-margin-top: 92px; }
+  :where(a, button, input, select, textarea):focus-visible { outline: 2px solid #3b82f6; outline-offset: 3px; }
+  ::selection { @apply bg-blue-200 text-ink; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[1248px] px-6 sm:px-10 lg:px-12; }
+  .section { @apply py-16 sm:py-[76px] lg:py-[88px]; }
+  .section-title { @apply mt-3 text-[2.15rem] font-extrabold leading-[1.1] tracking-[-0.055em] sm:text-[2.8rem]; }
+  .eyebrow { @apply text-xs font-extrabold uppercase tracking-[0.17em] sm:text-[0.8rem]; }
+  .button { @apply inline-flex min-h-12 items-center justify-center rounded-lg px-5 text-center text-sm font-extrabold transition-colors; }
+  .button-primary { @apply bg-cobalt text-white hover:bg-blue-700; }
+  .button-outline { @apply border border-slate-500/70 bg-white/[0.03] text-white hover:bg-white/10; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white shadow-[0_2px_5px_rgba(15,23,42,0.035)]; }
+  .icon-tile { @apply grid size-12 shrink-0 place-items-center rounded-xl bg-blue-50 text-cobalt; }
+  .status { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-bold; }
+  .field { @apply grid min-w-0 gap-2 text-sm font-bold; }
+  .field :is(input, textarea, select) { @apply min-h-12 min-w-0 rounded-lg border border-slate-300 bg-surface px-3.5 py-2.5 text-base font-medium text-ink placeholder:text-slate-500; }
+  .field select { @apply truncate pr-10; }
+  .corporate-row { @apply flex items-start gap-3 py-3.5; }
+  .corporate-row svg { @apply mt-1 size-5 shrink-0 text-blue-300; }
+  .corporate-row dt { @apply text-sm text-slate-300; }
+  .corporate-row dd { @apply mt-0.5 break-all font-bold; }
+  .legal-copy h2 { @apply mb-2 mt-8 text-xl font-extrabold tracking-tight; }
+  .legal-copy p { @apply mt-3 leading-7 text-slate-700; }
+  .legal-copy a { @apply font-semibold text-cobalt underline underline-offset-2; }
+}
+
+.hero {
+  background-image: radial-gradient(ellipse at 76% 54%, #142651 0%, #0f172a 60%);
+}
+
+.hero-art {
+  aspect-ratio: 1;
+  width: min(100% + 28px, 540px);
+  justify-self: center;
+  margin-block: -12px -32px;
+  background: center / contain no-repeat url("/hero-globe.webp");
+  mix-blend-mode: screen;
+  mask-image: radial-gradient(ellipse, #000 0%, #000 36%, #000a 54%, transparent 72%);
+}
+
+@media (min-width: 1024px) {
+  .hero-art { width: min(120%, 620px); margin: 0 -40px 0 -10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
