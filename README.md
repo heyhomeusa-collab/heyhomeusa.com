@@ -1,4 +1,4 @@
-# HeyHome LLC
+# Hey Home
 
 A Next.js App Router site for [heyhomeusa.com](https://heyhomeusa.com), built with TypeScript, Tailwind CSS, and Lucide React. Production builds export static pages and assets for edge delivery.
 

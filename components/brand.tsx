@@ -6,7 +6,7 @@ export function Brand() {
       <span className="grid size-9 place-items-center rounded-lg bg-cobalt">
         <House aria-hidden="true" size={20} strokeWidth={2.2} />
       </span>
-      <span>HeyHome <span className="text-slate-400">LLC</span></span>
+      <span>Hey Home</span>
     </a>
   );
 }

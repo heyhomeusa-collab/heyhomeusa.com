@@ -48,7 +48,7 @@ export default function Home() {
               Engineering Digital Products, Global Education Bridges, and <span className="text-blue-400 sm:whitespace-nowrap">Automated Systems.</span>
             </h1>
             <p className="mt-6 max-w-lg text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-              HeyHome LLC is a Florida-based studio building consumer software, international education tools, quantitative systems, and hospitality technology.
+              Hey Home is a Florida-based studio building consumer software, international education tools, quantitative systems, and hospitality technology.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#ventures" className="button button-primary">Explore Our Divisions</a>
@@ -132,7 +132,7 @@ export default function Home() {
             <aside aria-labelledby="corporate-title" className="corporate-card overflow-hidden rounded-2xl bg-ink p-7 text-white sm:p-8">
               <h3 id="corporate-title" className="text-xl font-extrabold tracking-tight">Corporate Details</h3>
               <dl className="mt-5 divide-y divide-white/10">
-                <div className="corporate-row"><Building2 aria-hidden="true" /><div><dt>Legal entity</dt><dd>HeyHome LLC</dd></div></div>
+                <div className="corporate-row"><Building2 aria-hidden="true" /><div><dt>Legal entity</dt><dd>Hey Homes LLC</dd></div></div>
                 <div className="corporate-row"><MapPin aria-hidden="true" /><div><dt>Jurisdiction</dt><dd>State of Florida, USA</dd></div></div>
                 <div className="corporate-row"><Mail aria-hidden="true" /><div><dt>Official email</dt><dd><a href={`mailto:${contactEmail}`} className="text-blue-300 hover:underline">{contactEmail}</a></dd></div></div>
               </dl>
