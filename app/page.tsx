@@ -16,7 +16,7 @@ const divisions = [
     id: "education-division", icon: Globe2, title: "Global Partnerships Alliance & Academy",
     status: "Active Initiative", tone: "bg-blue-50 text-blue-800",
     description: "International education consulting and digital student onboarding in alliance with the English Language Institute at Seminole State College.",
-    topics: ["Enrollment Website", "Student Support Mobile App"],
+    topics: [{ label: "Enrollment Website", href: "https://www.globalpalliance.com/" }, "Student Support Mobile App"],
   },
   {
     id: "quantitative-tech", icon: ChartNoAxesCombined, title: "Quantitative Finance & Algorithmic Systems",
@@ -75,7 +75,21 @@ export default function Home() {
                 <h3 className="text-xl font-extrabold tracking-tight sm:text-[1.4rem]">{title}</h3>
                 <p className="mb-5 mt-2 max-w-lg leading-7 text-slate-600">{description}</p>
                 <ul aria-label={`${title} areas of work`} className="mt-auto flex flex-wrap gap-2">
-                  {topics.map((topic) => <li key={topic} className="rounded-md border border-slate-200 bg-surface px-2.5 py-1 text-xs font-semibold text-slate-600">{topic}</li>)}
+                  {topics.map((topic) => {
+                    const pillClass = "rounded-md border border-slate-200 bg-surface px-2.5 py-1 text-xs font-semibold text-slate-600";
+
+                    if (typeof topic === "string") {
+                      return <li key={topic} className={pillClass}>{topic}</li>;
+                    }
+
+                    return (
+                      <li key={topic.label}>
+                        <a href={topic.href} className={`${pillClass} block underline underline-offset-2 hover:border-blue-200 hover:text-cobalt`}>
+                          {topic.label}
+                        </a>
+                      </li>
+                    );
+                  })}
                 </ul>
               </article>
             ))}
