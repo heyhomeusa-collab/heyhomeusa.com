@@ -10,7 +10,7 @@ const divisions = [
     id: "mobile-applications", icon: Smartphone, title: "Mobile & Consumer Applications",
     status: "Active", tone: "bg-emerald-50 text-emerald-800",
     description: "Full-cycle iOS and Android development across cognitive gaming, student utilities, and consumer apps, including Brain8.",
-    topics: ["iOS & Android", "Brain8"],
+    topics: ["iOS & Android", { label: "Brain8", href: "https://b8.heyhomeusa.com/" }],
   },
   {
     id: "education-division", icon: Globe2, title: "Global Partnerships Alliance & Academy",
